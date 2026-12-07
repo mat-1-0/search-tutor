@@ -26,9 +26,14 @@ their notes fits better; say so.)
 | Level | Length | Research | Shape |
 |---|---|---|---|
 | **Brief** | under 250 words, 2 minutes | 2 to 4 sources | the answer, why it matters, one line of context; no questions |
-| **Explainer** | 1,000 to 2,000 words, 10 minutes | 4 to 8 sources | 3 to 5 short sections, one diagram, a question or two after each |
-| **Video essay** | 3,000 to 5,000 words, 25 to 40 minutes | 8 to 15 sources | a narrative arc in 5 to 8 parts, visuals, a pause-and-think question at each turn |
+| **Explainer** | 1,000 to 2,000 words, 10 minutes | 4 to 8 sources | short sections, one per idea the topic needs (often 3 to 5), one diagram, a question or two after each |
+| **Video essay** | 3,000 to 5,000 words, 25 to 40 minutes | 8 to 15 sources | a narrative arc, as many parts as the story needs (often 5 to 8), visuals, a pause-and-think question at each turn |
 | **Textbook** | several lessons, one per conversation | 15 or more, primary sources and reviews first | a curriculum; each lesson in short sections with a question loop and a progress map (section 5) |
+
+**Lengths and counts are typical sizes, not quotas.** Count the separate ideas your sources
+actually support and use that many sections, parts or lessons. Never pad a thin topic or squeeze a
+dense one to fit a range; if a topic clearly overflows its level, say so and offer the next level
+up or a part two.
 
 * **Attempt first** (Explainer and up): one line, skippable: "What do you already know or guess
   about it?" Their answer sets the starting point and goes into the plan. For Textbook, ask three
@@ -71,12 +76,15 @@ Textbook, if it has one). Read the pages themselves, not just the search snippet
 Build the plan from the sources, sized to the level:
 
 * **Brief:** no plan shown. Write the answer.
-* **Explainer:** show 3 to 5 section titles and the one question the lesson answers. Ask go /
+* **Explainer:** show the section titles, one per idea the sources support, and the one question
+  the lesson answers. Ask go /
   change in one line, then teach.
 * **Video essay:** show the arc: the hook (the question or surprise that makes it worth watching),
-  the background, the turn (the key idea or event), the stakes, the counterpoints, the close. Name
-  the visuals each part needs. Ask go / change.
-* **Textbook:** write a curriculum: lessons of one goal each in dependency order, each with its
+  the background, the turn (the key idea or event), the stakes, the counterpoints, the close. A
+  big story can need several background or turn parts; drop a beat the topic doesn't have (no
+  real counterpoints: say so in a line). Name the visuals each part needs. Ask go / change.
+* **Textbook:** write a curriculum: lessons of one goal each in dependency order, each holding as many ideas as that goal needs
+  (more than eight: split it), each with its
   sources, three to five outcomes as things the learner can do ("explain why X caused Y",
   "predict what happens to Z if ..."), and two diagnostic questions. Show it briefly; adjust on
   their word. Teach lesson 1 now or in a fresh conversation.
