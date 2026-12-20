@@ -125,7 +125,7 @@ or cut.
 * **Brief:** the answer in the first sentence, then why it matters, then one line of context. End
   with "Want it at Explainer level?" and nothing else.
 * **Explainer:** every section runs the same cycle: a one-line **predict** question they answer
-  before reading on; then the **theory**, opening by settling their prediction in a line, then the
+  before reading on; then, whatever the answer and with no follow-up, the **theory**, opening by settling their prediction in a line, then the
   idea, an example and a summary line, in about 250 words (one diagram in the lesson, where it
   helps most); then one or two **questions**, one per message, that make them use the idea in a
   new case. No questions inside the theory, no new theory inside the questions except the short
@@ -136,7 +136,8 @@ or cut.
   the arc, one **pause and think** question; wait for their answer before going on.
 * **Textbook:** each lesson starts with the probe questions, then short textbook sections, one idea
   each, every section in the same cycle:
-  a. **Predict:** a numbered heading and one short question they answer in a line. Wait for it.
+  a. **Predict:** a numbered heading and one short question they answer in a line. Wait for it. Whatever they answer, right, wrong or "no idea", go straight to the theory: no follow-up,
+     no hint, no second try.
   b. **Theory,** about 300 words of yours: settle their prediction in a line; a few sentences of
      motivation (the puzzle or failure that forces the idea); the idea with its sources, linked
      to earlier sections; one diagram; a fully worked example; a one-line summary.
