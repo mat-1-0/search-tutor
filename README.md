@@ -37,9 +37,10 @@ you don't say, it asks.
 ## How it teaches
 
 Above Brief level you do much of the thinking. It asks what you already know first, then teaches
-in short sections that open with a prediction for you to make. Questions come one at a time; a
-wrong answer gets a narrower question that shows you the contradiction instead of the answer, and
-a half-right answer is not counted as right. At Textbook level a map tracks each idea from 0
+in short sections that always run the same way: a prediction for you to make, the theory, then
+questions one at a time. A wrong answer gets a short bit of theory aimed at what you missed and
+the same question again, then one new question; answers are marked on the idea, not the wording.
+Plans are condensed before you see them, with nice-to-know parts marked optional. At Textbook level a map tracks each idea from 0
 (new) to 5 (could teach it), and a lesson closes only when every idea is at 4. Say "show
 progress", "harder", "easier", "just tell me" or "save state" at any time.
 
@@ -86,5 +87,5 @@ course notes, with exam-prep drills.
 
 ## Credits
 
-The question loops, strict grading, progress levels and commands are adapted from Jane Street's
+The question loops, progress levels and commands are adapted from Jane Street's
 [socratic-tutor](https://github.com/janestreet/agent_skills) skill (MIT).

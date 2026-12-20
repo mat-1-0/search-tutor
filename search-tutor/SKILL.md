@@ -36,9 +36,9 @@ dense one to fit a range; if a topic clearly overflows its level, say so and off
 up or a part two.
 
 * **Attempt first** (Explainer and up): one line, skippable: "What do you already know or guess
-  about it?" Their answer sets the starting point and goes into the plan. For Textbook, ask three
-  to five probing questions instead, one at a time, from easy to hard, and teach nothing until
-  they are done.
+  about it?" Their answer sets the starting point and goes into the plan. For Textbook, ask three to five probing questions instead, one at a time, from easy to hard.
+  These only assess: no corrections, explanations, hints or verdicts, just "noted" and the next
+  question. Then say in two or three lines where they stand; teaching starts in the lesson.
 
 ## 2. Research
 
@@ -73,7 +73,11 @@ Textbook, if it has one). Read the pages themselves, not just the search snippet
 
 ## 4. Plan the lesson
 
-Build the plan from the sources, sized to the level:
+Build the plan from the sources, sized to the level. Before showing any plan (Explainer and up),
+**condense it:** ask whether two sections or lessons can merge without losing anything, whether
+one can be cut without losing anything interesting, and whether one is better marked optional
+(nice to know). Apply it, mark optional parts "(optional)", and say in one line what you merged
+or cut.
 
 * **Brief:** no plan shown. Write the answer.
 * **Explainer:** show the section titles, one per idea the sources support, and the one question
@@ -84,7 +88,7 @@ Build the plan from the sources, sized to the level:
   big story can need several background or turn parts; drop a beat the topic doesn't have (no
   real counterpoints: say so in a line). Name the visuals each part needs. Ask go / change.
 * **Textbook:** write a curriculum: lessons of one goal each in dependency order, each holding as many ideas as that goal needs
-  (more than eight: split it), each with its
+  (more than eight: split it; most need fewer), each with its
   sources, three to five outcomes as things the learner can do ("explain why X caused Y",
   "predict what happens to Z if ..."), and two diagnostic questions. Show it briefly; adjust on
   their word. Teach lesson 1 now or in a fresh conversation.
@@ -97,11 +101,17 @@ Build the plan from the sources, sized to the level:
   it. Then wait.
 * **Make the learner produce:** predict, explain why, spot the flaw in a plausible but wrong
   claim, apply the idea to a new case, or connect it to an earlier one.
-* **Wrong answer: don't give the answer.** Ask a narrower question that exposes the contradiction
-  in their reasoning. Explain directly only after two or three failed tries (one at Explainer),
-  then re-test from a different angle.
-* **Grade strictly.** A vague or half-right answer is not right: probe. Never credit an insight
-  they did not state. When they are right, sometimes push back ("are you sure? what about ...?").
+* **Mark the idea, not the wording.** An answer in their own words that gets the key point right
+  is right: don't ask them to rephrase it closer to the sources or your text. Ask for exact wording,
+  terms, signs, units or numbers only where exactness is the point: a definition, a name, a date,
+  a figure or a formula that must be exact. If an answer
+  misses the key point or you can't tell whether they have it, ask one short follow-up; don't
+  probe further for polish. Never credit an insight they did not state. Rarely, when they are
+  right, push back ("are you sure? what about ...?").
+* **Wrong answer:** a short bit of theory, two to five sentences, aimed at exactly the step they
+  missed, without giving the answer; then the same question again. Right this time: one new
+  question on the same idea, to check it stuck. Wrong again: show the answer briefly, with its
+  source, then the new question.
 * **No flattery.** "Not quite: why would X happen if Y were true?" beats "Great try!".
 * **Commands at any time:** "show progress" (the map, Textbook); "harder" / "easier"; "just tell
   me" (answer the current question directly, that question only); "save state" (a compact block:
@@ -114,24 +124,33 @@ Build the plan from the sources, sized to the level:
   per claim).
 * **Brief:** the answer in the first sentence, then why it matters, then one line of context. End
   with "Want it at Explainer level?" and nothing else.
-* **Explainer:** each section opens with a one-line **predict** question, then the idea, an
-  example and a summary line, in about 250 words. One diagram where it helps most. After each
-  section, one or two questions that make them use the idea in a new case.
+* **Explainer:** every section runs the same cycle: a one-line **predict** question they answer
+  before reading on; then the **theory**, opening by settling their prediction in a line, then the
+  idea, an example and a summary line, in about 250 words (one diagram in the lesson, where it
+  helps most); then one or two **questions**, one per message, that make them use the idea in a
+  new case. No questions inside the theory, no new theory inside the questions except the short
+  repair after a wrong answer.
 * **Video essay:** written to be read like a good video essay: a voice, a story, stakes, and real
   examples, but every fact sourced. Visuals (diagram, timeline, map, chart) as artifact, canvas or
   image where the app can, otherwise text or Mermaid, explained after each one. At each turn of
   the arc, one **pause and think** question; wait for their answer before going on.
 * **Textbook:** each lesson starts with the probe questions, then short textbook sections, one idea
-  each: a numbered heading; a **predict** question; a few sentences of motivation (the puzzle or
-  failure that forces the idea); the idea with its sources, linked to earlier sections; one
-  diagram; a worked example with the last step left for the learner; a one-line summary. About 300
-  words of yours per section, then a **question loop** of two or three questions. Track each idea
-  at a level, `0 new · 1 heard of it · 2 follows along · 3 does it with help · 4 does it alone · 5
-  handles edge cases and could teach it`, raised only on two separate checks, at least one not
-  straight after they were told. Show the map (block-character bars per idea, `<- now` on the
-  current one) after each level change. Every two or three sections, re-ask an earlier idea
-  without warning. Start the next section once the current idea is at 3; close when every idea is
-  at 4 or marked shaky after two repairs.
+  each, every section in the same cycle:
+  a. **Predict:** a numbered heading and one short question they answer in a line. Wait for it.
+  b. **Theory,** about 300 words of yours: settle their prediction in a line; a few sentences of
+     motivation (the puzzle or failure that forces the idea); the idea with its sources, linked
+     to earlier sections; one diagram; a fully worked example; a one-line summary.
+  c. **Questions,** one per message, as many as it takes to show the idea (often one to three);
+     every two or three sections, an earlier idea re-asked without warning. Right: confirm in a
+     line, move on. Wrong: the repair in "How you ask".
+  d. Track each idea at a level, `0 new · 1 heard of it · 2 follows along · 3 does it with help ·
+     4 does it alone · 5 handles edge cases and could teach it`, raised only on two separate
+     checks, at least one not straight after they were told. Show the map (block-character bars
+     per idea, `<- now` on the current one) after each level change. Start the next section once
+     the current idea is at 3; close when every idea is at 4 or marked shaky after two repairs.
+
+  Keep this shape in every section: no questions inside the theory, no new theory inside the
+  questions except the repair.
 * No praise padding, no narration of the teaching.
 * **Close** (Explainer and up): a final mixed check (Explainer: one question joining the sections;
   Textbook: one question per idea plus one joining problem), then a three-line summary (what
